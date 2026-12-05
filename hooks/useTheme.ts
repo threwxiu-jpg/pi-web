@@ -24,8 +24,8 @@ function emit(): void {
 }
 
 function getSystemTheme(): ResolvedTheme {
-  if (typeof window === "undefined") return "light";
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  if (typeof window === "undefined") return "editorial";
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "editorial";
 }
 
 function readStoredPreference(): ThemePreference {
